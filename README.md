@@ -19,7 +19,7 @@ MEB kazanımları ve yıllık planlar cebinde, haftanın kazanımı her zaman ha
 </div>
 
 > [!NOTE]
-> Bu bir beta sürümüdür ve MEB'in resmî uygulaması değildir. Şimdiye kadar yalnızca Android 16 emülatöründe denendi. Resmî işlerde MEB'in kendi belgelerini esas alın.
+> Bu bir beta sürümüdür ve MEB'in resmî uygulaması değildir. Şimdiye kadar Samsung Galaxy S24 FE telefonda ve Android 16 emülatöründe denendi, başka cihazlarda sorun çıkabilir. Resmî işlerde MEB'in kendi belgelerini esas alın.
 
 ## Neler yapıyor?
 
