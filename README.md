@@ -32,7 +32,7 @@ MEB kazanımları ve yıllık planlar cebinde, haftanın kazanımı her zaman ha
 - **Profiller:** İki okulda çalışanlar için ayrı dersler, işaretler ve ayarlar.
 - **12 tema seçeneği:** Açık, koyu, OLED siyah, Catppuccin, Nord, Gruvbox, Dracula ve diğerleri.
 
-Programlar, planlar ve arama internetsiz çalışır. İnternet yalnızca materyaller ve dış bağlantılar için kullanılır. Uygulama hesap istemez, reklam ya da izleme kodu içermez. Derslerin ve işaretlerin telefonunda durur. Materyal için açtığın sitelerin kendi çerez ve gizlilik kuralları geçerlidir.
+Programlar, planlar ve arama internetsiz çalışır. İnternet yalnızca materyaller ve dış bağlantılar için kullanılır. Uygulama hesap istemez, reklam ya da izleme kodu içermez. Derslerin ve işaretlerin telefonunda durur; Android yedeklemen açıksa Google hesabındaki yedeğe de girer. Materyal için açtığın sitelerin kendi çerez ve gizlilik kuralları geçerlidir.
 
 <div align="center">
 <img src="gorseller/temalar.png" width="23%" alt="Dersin temaları">
