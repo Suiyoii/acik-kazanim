@@ -1,0 +1,6 @@
+derleme/
+ham/
+*.apk
+android/imza.*
+.capy-managed.json
+__pycache__/

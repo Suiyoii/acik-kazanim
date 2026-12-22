@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="tr" data-tema="acik">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kazanımlar</title>
+<link rel="icon" href="data:,">
+<script>
+  try {
+    const t = JSON.parse(localStorage.getItem("kayit") || "{}").tema || "sistem";
+    document.documentElement.dataset.tema = t !== "sistem" ? t : matchMedia("(prefers-color-scheme:dark)").matches ? "koyu" : "acik";
+  } catch (e) {}
+</script>
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<header id="ust"></header>
+<main id="ana"></main>
+<nav id="alt">
+  <a href="#/" data-s="hafta"><i><svg viewBox="0 0 24 24"><path d="M7 3v3m10-3v3M4 9h16M5 5h14a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm4 9 2 2 4-4"/></svg></i><span>Bu hafta</span></a>
+  <a href="#/p" data-s="program"><i><svg viewBox="0 0 24 24"><path d="M12 6.5C10 5 7 4.5 4 5v13c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5V5c-3-.5-6 0-8 1.5Zm0 0V19"/></svg></i><span>Programlar</span></a>
+  <a href="#/a" data-s="ara"><i><svg viewBox="0 0 24 24"><path d="m20 20-4.5-4.5M17 10.5a6.5 6.5 0 1 1-13 0 6.5 6.5 0 0 1 13 0Z"/></svg></i><span>Ara</span></a>
+  <a href="#/s" data-s="ayar"><i><svg viewBox="0 0 24 24"><path d="M4 7h9m4 0h3M4 17h3m4 0h9M15 4.5v5M9 14.5v5"/></svg></i><span>Ayarlar</span></a>
+</nav>
+<div id="bildirim" role="status"></div>
+<script src="uygulama.js"></script>
+</body>
+</html>
