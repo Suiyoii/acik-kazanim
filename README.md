@@ -1,11 +1,13 @@
 <div align="center">
 
-# Kazanım Defteri
+<img src="gorseller/simge.png" width="112" alt="Açık Kazanım simgesi">
+
+# Açık Kazanım
 
 **Öğretmenler için, reklamsız ve ücretsiz bir Android uygulaması.**
 MEB kazanımları ve yıllık planlar cebinde, haftanın kazanımı her zaman hazır.
 
-![Sürüm](https://img.shields.io/badge/s%C3%BCr%C3%BCm-0.1.0%20beta-1f5fbf)
+![Sürüm](https://img.shields.io/badge/s%C3%BCr%C3%BCm-0.1.1%20beta-1f5fbf)
 ![Android](https://img.shields.io/badge/Android-8.0%2B-1f5fbf)
 ![Lisans](https://img.shields.io/badge/lisans-GPL--3.0-1f5fbf)
 

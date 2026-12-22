@@ -4,8 +4,8 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
-SURUM_KODU=8
-SURUM_ADI=0.1.0-beta
+SURUM_KODU=9
+SURUM_ADI=0.1.1-beta
 D=derleme
 BAT=""; EXE=""
 case "$(uname -s)" in
@@ -29,8 +29,8 @@ cp -r uygulama "$D/assets"
 if [ ! -f android/imza.keystore ]; then
   python -c "import secrets; print(secrets.token_hex(16), end='')" > android/imza.parola
   "$JAVA_HOME/bin/keytool" -genkeypair -keystore android/imza.keystore -storepass:file android/imza.parola -alias kazanim \
-    -keyalg RSA -keysize 3072 -validity 10000 -dname "CN=Kazanim Defteri"
+    -keyalg RSA -keysize 3072 -validity 10000 -dname "CN=Acik Kazanim"
 fi
-"$BT/apksigner$BAT" sign --ks android/imza.keystore --ks-pass file:android/imza.parola --out "kazanim-defteri-$SURUM_ADI.apk" "$D/hizali.apk"
-rm -f "kazanim-defteri-$SURUM_ADI.apk.idsig"
-ls -la "kazanim-defteri-$SURUM_ADI.apk"
+"$BT/apksigner$BAT" sign --ks android/imza.keystore --ks-pass file:android/imza.parola --out "acik-kazanim-$SURUM_ADI.apk" "$D/hizali.apk"
+rm -f "acik-kazanim-$SURUM_ADI.apk.idsig"
+ls -la "acik-kazanim-$SURUM_ADI.apk"

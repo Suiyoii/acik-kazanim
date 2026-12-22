@@ -242,7 +242,7 @@ public class PdfEkran extends Activity {
             ContentValues v = new ContentValues();
             v.put(MediaStore.Downloads.DISPLAY_NAME, PdfDepo.dosyaAdi(ad));
             v.put(MediaStore.Downloads.MIME_TYPE, "application/pdf");
-            v.put(MediaStore.Downloads.RELATIVE_PATH, Environment.DIRECTORY_DOWNLOADS + "/Kazanım Defteri");
+            v.put(MediaStore.Downloads.RELATIVE_PATH, Environment.DIRECTORY_DOWNLOADS + "/Açık Kazanım");
             v.put(MediaStore.Downloads.IS_PENDING, 1);
             Uri u = getContentResolver().insert(MediaStore.Downloads.EXTERNAL_CONTENT_URI, v);
             try {
@@ -250,7 +250,7 @@ public class PdfEkran extends Activity {
                 v.clear();
                 v.put(MediaStore.Downloads.IS_PENDING, 0);
                 getContentResolver().update(u, v, null, null);
-                bildir("İndirilenler / Kazanım Defteri klasörüne kaydedildi");
+                bildir("İndirilenler / Açık Kazanım klasörüne kaydedildi");
             } catch (IOException | RuntimeException e) {
                 if (u != null) {
                     getContentResolver().delete(u, null, null);
